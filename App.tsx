@@ -73,8 +73,10 @@ const App: React.FC = () => {
   return (
     <div className="min-h-screen container mx-auto p-4 flex flex-col font-sans">
       <header className="mb-4">
-        <h1 className="text-2xl font-bold text-gray-800 dark:text-gray-200">Gemini TTS – Word/Delimiter batching</h1>
-        <p className="text-sm text-gray-500 dark:text-gray-400">Fusion + Threads + Settings</p>
+        <h1 className="text-2xl font-bold text-gray-800 dark:text-gray-200">Gemini TTS – Chuyển văn bản thành giọng nói</h1>
+        <p className="text-sm text-gray-500 dark:text-gray-400 mt-2">
+          Được viết bởi Admin Tấn Văn - Admin nhóm <a href="https://zalo.me/g/tdhnzw234" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Cộng Đồng Youtube Tấn Văn</a>. Fb cá nhân: <a href="https://www.facebook.com/lvtan27" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Lưu Tấn Văn</a>
+        </p>
       </header>
 
       <div className="flex border-b border-gray-200 dark:border-gray-700">
