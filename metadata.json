@@ -1,0 +1,5 @@
+{
+  "name": "Voice Gemini TTS ",
+  "description": "A web application to batch process text-to-speech conversion using the Gemini API. It allows splitting text by word count or delimiter, customizing voice, model, and style, and then downloading the generated audio files.",
+  "requestFramePermissions": []
+}
